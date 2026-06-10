@@ -474,7 +474,7 @@ footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:90px 0 
       <button class="search-btn" id="searchToggle" aria-label="Search the menu">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
       </button>
-      <a href="tel:3318080001" class="btn nav-book">Book a Table</a>
+      <a href="tel:3318080001" class="btn nav-book">(331) 808-0001</a>
       <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -504,7 +504,7 @@ footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:90px 0 
     <h1 class="h-xl reveal d1">Enjoy a Symphony of Flavors<br>at Exquisite Skillet</h1>
     <p class="lead reveal d2">Skillets, omelets, crepes and pancake stacks made from scratch every morning — the kind of breakfast worth getting up early for, right here in Plano.</p>
     <div class="reveal d3">
-      <a href="tel:3318080001" class="btn">Reserve Today</a>
+      <a href="tel:3318080001" class="btn">Call (331) 808-0001</a>
       <div class="stars">
         <span class="star-row">&#9733;&#9733;&#9733;&#9733;<span class="partial">&#9733;</span></span>
         <span class="note">4.4-Star Average &middot; 450 Google Reviews</span>
@@ -783,22 +783,6 @@ footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:90px 0 
   </div>
 </section>
 
-<!-- ===== NEWSLETTER ===== -->
-<section id="newsletter" style="padding-top:40px">
-  <div class="wrap">
-    <div class="news-band reveal">
-      <span class="eyebrow">Stay In the Loop</span>
-      <h2 class="h-lg">Subscribe to Our Newsletter</h2>
-      <p class="lead" style="margin:14px auto 0">Specials, seasonal pancakes and the occasional free-coffee morning — no spam, ever.</p>
-      <form class="news-form" id="newsForm">
-        <input type="email" id="newsEmail" required placeholder="Your email address">
-        <button type="submit" class="btn">Subscribe</button>
-      </form>
-      <p class="news-msg" id="newsMsg">Thanks! You're on the list.</p>
-    </div>
-  </div>
-</section>
-
 <!-- ===== INSTAGRAM ===== -->
 <section id="instagram" style="padding-top:30px">
   <div class="wrap">
@@ -915,13 +899,6 @@ searchInput.addEventListener('keydown', e => {
     document.querySelectorAll('.mi').forEach(mi => mi.style.display = '');
     searchBar.classList.remove('open');
   }
-});
-
-// ===== newsletter stub =====
-document.getElementById('newsForm').addEventListener('submit', e => {
-  e.preventDefault();
-  document.getElementById('newsMsg').classList.add('show');
-  document.getElementById('newsEmail').value = '';
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
