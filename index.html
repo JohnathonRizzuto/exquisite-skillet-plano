@@ -466,7 +466,6 @@ footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:90px 0 
     <ul class="nav-links">
       <li><a href="#home">Home</a></li>
       <li><a href="#menu">Menu</a></li>
-      <li><a href="#reservation">Reservation</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#blog">Blog</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -488,7 +487,6 @@ footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:90px 0 
 <div class="mobile-menu" id="mobileMenu">
   <a href="#home">Home</a>
   <a href="#menu">Menu</a>
-  <a href="#reservation">Reservation</a>
   <a href="#about">About</a>
   <a href="#blog">Blog</a>
   <a href="#contact">Contact</a>
@@ -674,32 +672,6 @@ footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:90px 0 
   </div>
 </section>
 
-<!-- ===== RESERVATION ===== -->
-<section id="reservation">
-  <div class="wrap">
-    <div class="res-box reveal">
-      <div style="text-align:center">
-        <span class="eyebrow">Reservation</span>
-        <h2 class="h-lg">Fill In The Form Below<br>to Make a Reservation</h2>
-      </div>
-      <form class="res-grid" id="resForm">
-        <div class="field"><label for="r-name">Name</label><input type="text" id="r-name" required placeholder="Your name"></div>
-        <div class="field"><label for="r-phone">Phone</label><input type="tel" id="r-phone" required placeholder="(555) 555-5555"></div>
-        <div class="field"><label for="r-email">Email</label><input type="email" id="r-email" placeholder="you@email.com"></div>
-        <div class="field"><label for="r-guests">Guests</label>
-          <select id="r-guests"><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select>
-        </div>
-        <div class="field"><label for="r-date">Date</label><input type="date" id="r-date" required></div>
-        <div class="field"><label for="r-time">Time</label>
-          <select id="r-time"><option>6:00 AM</option><option>7:00 AM</option><option>8:00 AM</option><option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option></select>
-        </div>
-        <div class="res-submit"><button type="submit" class="btn">Book a Table</button></div>
-        <p class="res-msg" id="resMsg">Thanks, <span id="resName"></span>! We seat parties by phone — tap to confirm your table: <a href="tel:3318080001">(331) 808-0001</a></p>
-      </form>
-    </div>
-  </div>
-</section>
-
 <!-- ===== INFO + HOURS ===== -->
 <section id="contact">
   <div class="wrap">
@@ -867,7 +839,6 @@ footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:90px 0 
         <h4>Quick Links</h4>
         <ul>
           <li><a href="#menu">Menu</a></li>
-          <li><a href="#reservation">Reservation</a></li>
           <li><a href="#about">About Us</a></li>
           <li><a href="#reviews">Reviews</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -944,13 +915,6 @@ searchInput.addEventListener('keydown', e => {
     document.querySelectorAll('.mi').forEach(mi => mi.style.display = '');
     searchBar.classList.remove('open');
   }
-});
-
-// ===== reservation stub -> phone =====
-document.getElementById('resForm').addEventListener('submit', e => {
-  e.preventDefault();
-  document.getElementById('resName').textContent = document.getElementById('r-name').value || 'friend';
-  document.getElementById('resMsg').classList.add('show');
 });
 
 // ===== newsletter stub =====
